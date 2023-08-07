@@ -27,7 +27,30 @@
 
 ![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/083ed4ef-b868-487d-a827-630ae52159b5)
 
-3.What is the IP address of your computer?
+3.(a) What is the IP address of your computer?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/e395511e-1f6c-4f3f-a1a8-5af76018cb20)
+
+(b) What is the IP address Of the gaia.cs.umass.edu server?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/93f7308a-902c-43d3-86e9-b16518201e34)
+
+4.What is the status code returned from the server to your browser?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/32985624-a87f-4899-9d2c-882bffadef19)
+
+5.When was the HTML file that you are retrieving last modified at the server?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/28ae1c52-b755-49f1-b712-5bf312cb0d6e)
+
+6.How many bytes of content are being returned to your browser?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/8b167d03-c3ed-4d9b-a672-1e741d522079)
+
+7.By inspecting the raw data in the packet content window, do you see any headers within the data that are not displayed in the packet-listing window? If so, name one.
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/fe38085a-f1b6-4685-8893-ecc8fea1dc01)
+
 
 
 
