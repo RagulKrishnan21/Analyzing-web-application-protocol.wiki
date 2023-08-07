@@ -12,6 +12,7 @@
 
 6. Stop Wireshark packet capture.
 
+
 ![Screenshot (91)](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/2859baa5-506a-46dd-962b-171cf76b5302)
 
 **By looking at the information in the HTTP GET and response messages, answer the following questions.**
@@ -69,6 +70,39 @@
 11.What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
 The server didn't return the file's of the contents since the browser loaded it from the cache
 ![Screenshot (106)](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/b134f3d5-baec-4190-b1a5-afc31d01a664)
+
+**3. Start up your web browser, and make sure your browser’s cache is cleared.**
+
+12.How many HTTP GET request messages did your browser send? Which packet number in the trace contains the GET message for the Bill or Rights?
+
+No.of. GET request: 02 PACKET NUMBERS: 45,57
+
+![Screenshot (108)](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/31d53a2f-1288-4438-8d28-f6daf0adbef5)
+
+13.Which packet number in the trace contains the status code and phrase associated with the response to the HTTP GET request?
+
+PACKET NUMBER: 57
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/14b4815a-8c59-4c92-bc47-e49a92685e19)
+
+PACKET NUMBER: 94
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/1351a952-afb6-487a-9ee0-c9c2376bbf38)
+
+14.What is the status code and phrase in the response?
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/14b4815a-8c59-4c92-bc47-e49a92685e19)
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/1351a952-afb6-487a-9ee0-c9c2376bbf38)
+
+15.How many data-containing TCP segments were needed to carry the single HTTP response and the text of the Bill of Rights?
+TCP sengments needed to carry single HTTP response: 4
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/9ba75e81-9d7a-44aa-9d3f-1fe01cab964a)
+
+16.What is the server’s response (status code and phrase) in response to the initial HTTP GET message from your browser?
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/2f85acfb-0b2a-44ad-9278-1b98e89fc320)
+
+
+17.When your browser sends the HTTP GET message for the second time, what new field is included in the HTTP GET message?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/79390ccc-7383-4837-8f7b-a973819050cf)
 
 
 
