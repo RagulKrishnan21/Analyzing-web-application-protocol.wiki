@@ -51,6 +51,28 @@
 
 ![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/fe38085a-f1b6-4685-8893-ecc8fea1dc01)
 
+**2. Before performing the steps below, ensure your browser’s cache is empty.**
+
+8.Inspect the contents of the first HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE” line in the HTTP GET?
+
+**NO**
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/ae087dda-51b2-4c11-ae38-279753539e20)
+
+9.Inspect the contents of the server response. Did the server explicitly return the contents of the file? How can you tell?
+
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/4ef57504-7e83-4a05-af60-df5444aa9328)
+
+10.Now inspect the contents of the second HTTP GET request from your browser to the server. Do you see an “IF-MODIFIED-SINCE:” line in the HTTP GET? What information follows the “IF-MODIFIED SINCE:” header?
+![image](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/f98d363f-4a2b-4b58-b0dd-c148ab3462c7)
+
+
+11.What is the HTTP status code and phrase returned from the server in response to this second HTTP GET? Did the server explicitly return the file’s contents? Explain.
+The server didn't return the file's of the contents since the browser loaded it from the cache
+![Screenshot (106)](https://github.com/RagulKrishnan21/Analyzing-web-application-protocol/assets/140303514/b134f3d5-baec-4190-b1a5-afc31d01a664)
+
+
+
+
 
 
 
